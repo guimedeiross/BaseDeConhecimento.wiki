@@ -49,4 +49,11 @@ dominio marcegaglia.com.br irá usar o roteamento configurado
 * Test de Ping salvando o horário e se foi feito com sucesso e salvando em um arquivo csv
 ---
 ### DENTRO DA PASTA Redes e Mikrotik POSSUI AS SEGUINTES INFORMAÇÕES:
-* Descompactar arquivos .gz
+* Configuração de Tunel Wireguard no cliente
+* 2 scripts de FailOver para o MikroTik
+---
+### DENTRO DA PASTA Windows POSSUI AS SEGUINTES INFORMAÇÕES:
+* Script para filtrar arquivo ou pasta deletada no Event Viewer do Windows quando tem Auditoria habilitada
+* Lista de comandos para criar um RAID1 usando o DiskPart no Windows
+* Script .bat para executar no cmd onde efetua o ping com data
+---
