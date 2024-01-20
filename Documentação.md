@@ -28,5 +28,18 @@
 * Remover Herança de pasta
 * Adicionar Permissão NTFS
 * Enviar email em um bloco de script ou inline ou seja código de envio de email todo em uma linha
-* Test de Ping salvando o horário e se foi feito com sucesso e salvando em um arquivo csv.
+* Test de Ping salvando o horário e se foi feito com sucesso e salvando em um arquivo csv
+---
+### DENTRO DA PASTA CPANEL-WHM POSSUI AS SEGUINTES INFORMAÇÕES:
+* Comando ver emails que mais enviam EXIM na sultimas 24 horas(no terminal)
+* Efetuar Search & Replace Manualmente SQL quando tem um DB MultiSite Wordpress
+* Verificar email que mais envia usando o JavaScript no Acompahar entrega do WHM
+* Verificar usuários que mais enviaram em um intervalo de tempo no log do exim(no terminal)
+* Script para baixar Arquivos SQL no painel web CPANEL usando o Javascript(Ideal para cliente que possuem muitos DBs e precisa fazer backup de todos)
+* Configuração de DKIM usando o opendkim com exim (usando o myvesta como exemplo)
+* Regra de roteamento onde configuramos que todos emails de dominio de remetente sagatransportes.com.br com destino ao
+dominio marcegaglia.com.br irá usar o roteamento configurado
+* Configuração de Realy no Exim para todos emails que forem enviado para hotmail.com sejam enviados a partir de outro servidor(Usado quando o ip do servidor atual está na blacklist da Microsoft)
+* Configuração do Exim4 para enviar por um relay como SendGrid ou AWS.
+* Arquivos para usar relay apenas para algumas contas de email especifico ou dominios especificos nos arquivos [emailsSendBySendgrid.txt e emailsSendByAWS.txt] e também para usa ro relay para todos os dominios com exceção de alguns no arquivo [excludesenderdomains.txt]
 ---
