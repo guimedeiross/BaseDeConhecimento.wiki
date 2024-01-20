@@ -35,11 +35,11 @@
 * Efetuar Search & Replace Manualmente SQL quando tem um DB MultiSite Wordpress
 * Verificar email que mais envia usando o JavaScript no Acompahar entrega do WHM
 * Verificar usuários que mais enviaram em um intervalo de tempo no log do exim(no terminal)
-* Script para baixar Arquivos SQL no painel web CPANEL usando o Javascript**(__Ideal para cliente que possuem muitos DBs e precisa fazer backup de todos__)**
+* Script para baixar Arquivos SQL no painel web CPANEL usando o Javascript(__Ideal para cliente que possuem muitos DBs e precisa fazer backup de todos__)
 * Configuração de DKIM usando o opendkim com exim (usando o myvesta como exemplo)
 * Regra de roteamento onde configuramos que todos emails de domínio de remetente sagatransportes.com.br com destino ao
 dominio marcegaglia.com.br irá usar o roteamento configurado
-* Configuração de Relay no Exim para todos emails que forem enviado para hotmail.com sejam enviados a partir de outro servidor** (Usado quando o ip do servidor atual está na blacklist da Microsoft) **
+* Configuração de Relay no Exim para todos emails que forem enviado para hotmail.com sejam enviados a partir de outro servidor(__Usado quando o ip do servidor atual está na blacklist da Microsoft__)
 * Configuração do Exim4 para enviar por um relay como SendGrid ou AWS
 * Arquivos para usar relay apenas para algumas contas de email especifico ou domínios específicos nos arquivos **[emailsSendBySendgrid.txt e emailsSendByAWS.txt]** e também para usar o relay para todos os domínios com exceção de alguns no arquivo **[excludesenderdomains.txt]**
 ---
