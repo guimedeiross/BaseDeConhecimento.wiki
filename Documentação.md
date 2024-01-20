@@ -19,7 +19,14 @@
 * CONFIGURAÇÃO DE SQUIDGUARD FILTRO LDAP NO PFSENSE
 * VER LOG DO LINUX EM UM PERÍODO DE TEMPO ESPECÍFICO
 ---
-### DENTRO DOS INSTALADORES POSSUI OS SEGUINTES SOFTWARES
-* Instalador do Python para Windows 7 de 32 e 64 bits
-* Instalador do RSAT para Windows 7 64 bits
+### DENTRO DA PASTA POWERSHELL POSSUI OS SEGUINTES SCRIPTS:
+* Descompactar arquivos .gz
+* Backup usando o Shadow Copy do Windows
+* Copiar ou mover arquivos
+* Verificar tamanho(armazenamento) da uma pasta
+* Script para manter 2 backups mais recentes do Windows Server Backup
+* Remover Herança de pasta
+* Adicionar Permissão NTFS
+* Enviar email em um bloco de script ou inline ou seja código de envio de email todo em uma linha
+* Test de Ping salvando o horário e se foi feito com sucesso e salvando em um arquivo csv.
 ---
