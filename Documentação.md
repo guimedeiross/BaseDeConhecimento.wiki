@@ -35,7 +35,7 @@
 * Efetuar Search & Replace Manualmente SQL quando tem um DB MultiSite Wordpress
 * Verificar email que mais envia usando o JavaScript no Acompahar entrega do WHM
 * Verificar usuários que mais enviaram em um intervalo de tempo no log do exim(no terminal)
-* Script para baixar Arquivos SQL no painel web CPANEL usando o Javascript** (Ideal para cliente que possuem muitos DBs e precisa fazer backup de todos) **
+* Script para baixar Arquivos SQL no painel web CPANEL usando o Javascript ** (Ideal para cliente que possuem muitos DBs e precisa fazer backup de todos) **
 * Configuração de DKIM usando o opendkim com exim (usando o myvesta como exemplo)
 * Regra de roteamento onde configuramos que todos emails de domínio de remetente sagatransportes.com.br com destino ao
 dominio marcegaglia.com.br irá usar o roteamento configurado
