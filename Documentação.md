@@ -19,17 +19,6 @@
 * CONFIGURAÇÃO DE SQUIDGUARD FILTRO LDAP NO PFSENSE
 * VER LOG DO LINUX EM UM PERÍODO DE TEMPO ESPECÍFICO
 ---
-### DENTRO DA PASTA POWERSHELL POSSUI OS SEGUINTES SCRIPTS:
-* Descompactar arquivos .gz
-* Backup usando o Shadow Copy do Windows
-* Copiar ou mover arquivos
-* Verificar tamanho(armazenamento) da uma pasta
-* Script para manter 2 backups mais recentes do Windows Server Backup
-* Remover Herança de pasta
-* Adicionar Permissão NTFS
-* Enviar email em um bloco de script ou inline ou seja código de envio de email todo em uma linha
-* Test de Ping salvando o horário e se foi feito com sucesso e salvando em um arquivo csv
----
 ### DENTRO DA PASTA CPANEL-WHM POSSUI AS SEGUINTES INFORMAÇÕES:
 * Comando ver emails que mais enviam EXIM na sultimas 24 horas(no terminal)
 * Efetuar Search & Replace Manualmente SQL quando tem um DB MultiSite Wordpress
@@ -43,3 +32,21 @@ dominio marcegaglia.com.br irá usar o roteamento configurado
 * Configuração do Exim4 para enviar por um relay como SendGrid ou AWS
 * Arquivos para usar relay apenas para algumas contas de email especifico ou domínios específicos nos arquivos **[emailsSendBySendgrid.txt e emailsSendByAWS.txt]** e também para usar o relay para todos os domínios com exceção de alguns no arquivo **[excludesenderdomains.txt]**
 ---
+### DENTRO DA PASTA LINUX POSSUI AS SEGUINTES INFORMAÇÕES:
+* Como Reparar o GRUB em um BTRFS Filesystem
+* Fazer Bakcup para um Diretório usando o rsync encima do FTP no Shell
+* Script Shell para instalar uma controladora UNIFI no Ubuntu
+---
+### DENTRO DA PASTA POWERSHELL POSSUI OS SEGUINTES SCRIPTS:
+* Descompactar arquivos .gz
+* Backup usando o Shadow Copy do Windows
+* Copiar ou mover arquivos
+* Verificar tamanho(armazenamento) da uma pasta
+* Script para manter 2 backups mais recentes do Windows Server Backup
+* Remover Herança de pasta
+* Adicionar Permissão NTFS
+* Enviar email em um bloco de script ou inline ou seja código de envio de email todo em uma linha
+* Test de Ping salvando o horário e se foi feito com sucesso e salvando em um arquivo csv
+---
+### DENTRO DA PASTA Redes e Mikrotik POSSUI AS SEGUINTES INFORMAÇÕES:
+* Descompactar arquivos .gz
