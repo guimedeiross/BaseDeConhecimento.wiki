@@ -56,4 +56,5 @@ dominio marcegaglia.com.br irá usar o roteamento configurado
 * Script para filtrar arquivo ou pasta deletada no Event Viewer do Windows quando tem Auditoria habilitada
 * Lista de comandos para criar um RAID1 usando o DiskPart no Windows
 * Script .bat para executar no cmd onde efetua o ping com data
+* Vídeo sobre erro de replicação de AD de versões diferentes (the specified domain does not exist or cannot be contacted) ou (o domínio especificado não existe ou não pode ser contatado)
 ---
