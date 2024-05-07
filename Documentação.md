@@ -33,6 +33,9 @@ dominio marcegaglia.com.br irá usar o roteamento configurado
 * Arquivos para usar relay apenas para algumas contas de email especifico ou domínios específicos nos arquivos **[emailsSendBySendgrid.txt e emailsSendByAWS.txt]** e também para usar o relay para todos os domínios com exceção de alguns no arquivo **[excludesenderdomains.txt]**
 ---
 ### DENTRO DA PASTA LINUX POSSUI AS SEGUINTES INFORMAÇÕES:
+* Configurar deduplicação com rmlint e BTRFS
+* Configurar painel WEB cloudberry(MSP) no agent linux
+* Recuperar vms de um hd que estava instalado o xenserver ou xcp-ng
 * Como Reparar o GRUB em um BTRFS Filesystem
 * Fazer Bakcup para um Diretório usando o rsync encima do FTP no Shell
 * Script Shell para instalar uma controladora UNIFI no Ubuntu
@@ -51,10 +54,14 @@ dominio marcegaglia.com.br irá usar o roteamento configurado
 ### DENTRO DA PASTA Redes e Mikrotik POSSUI AS SEGUINTES INFORMAÇÕES:
 * Configuração de Tunel Wireguard no cliente
 * 2 scripts de FailOver para o MikroTik
+* Script de configuração inicial do firewall
 ---
 ### DENTRO DA PASTA Windows POSSUI AS SEGUINTES INFORMAÇÕES:
 * Script para filtrar arquivo ou pasta deletada no Event Viewer do Windows quando tem Auditoria habilitada
 * Lista de comandos para criar um RAID1 usando o DiskPart no Windows
 * Script .bat para executar no cmd onde efetua o ping com data
 * Vídeo sobre erro de replicação de AD de versões diferentes (the specified domain does not exist or cannot be contacted) ou (o domínio especificado não existe ou não pode ser contatado)
+---
+### DENTRO DA PASTA Zabbix:
+* Tem uma pasta chamada "Ping direto do HOST" onde tem o script e configuração de UserParameter para configurar o ping direto do computador que está instalado o zabbix agent.
 ---
